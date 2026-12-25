@@ -1,4 +1,14 @@
-## Hi there 👋
+<h1 align="center">Saharat Yokthuan</h1>
+<p align="center">
+  <img src="https://files.catbox.moe/nvscv6.jpg" alt="Saharat Yokthuan" width="120" height="120">
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=olympus-xi&label=จำนวนผู้เข้าชม&color=0e75b6&style=flat" alt="จำนวนผู้เข้าชม" />
+  <img src="https://img.shields.io/github/followers/olympus-xi?label=%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B2%E0%B8%A1&style=flat&color=0e75b6" alt="จำนวนผู้ติดตาม" />
+</p>
+# เกี่ยวกับฉัน
+## ชื่อ
 
 <!--
 **likaraynah/likaraynah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
