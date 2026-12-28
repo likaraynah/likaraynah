@@ -78,7 +78,7 @@
 ### Connect · ติดต่อ & ลิงก์
 
 <div align="left">
-  <a href="https://github.com/likaraynah/Bio-TH">
+  <a href="https://likaraynah.github.io/Bio-TH/">
     <img src="https://img.shields.io/badge/Portfolio_(Bio--TH)-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio (Bio-TH)" />
   </a>
   <a href="https://github.com/likaraynah">
