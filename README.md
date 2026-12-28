@@ -103,11 +103,11 @@
 ### Focus & Stack
 
 <div align="left">
-  <img src="https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=38BDF8" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=38BDF8" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-0F172A?style=for-the-badge&logo=vite&logoColor=818CF8" alt="Vite" />
-  <img src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8" alt="Python" />
-  <img src="https://img.shields.io/badge/UI%20%26%20Brand%20Design-0F172A?style=for-the-badge&logo=figma&logoColor=818CF8" alt="UI & Brand Design" />
+  <img src="https://img.shields.io/badge/-0F172A?style=for-the-badge&logo=typescript&logoColor=38BDF8" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/-0F172A?style=for-the-badge&logo=react&logoColor=38BDF8" alt="React" />
+  <img src="https://img.shields.io/badge/-0F172A?style=for-the-badge&logo=vite&logoColor=818CF8" alt="Vite" />
+  <img src="https://img.shields.io/badge/-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8" alt="Python" />
+  <img src="https://img.shields.io/badge/-0F172A?style=for-the-badge&logo=figma&logoColor=818CF8" alt="UI & Brand Design" />
 </div>
 
 <br />
