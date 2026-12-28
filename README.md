@@ -5,7 +5,7 @@
 <br />
 
 <div align="center">
-  <img src="https://files.catbox.moe/nvscv6.jpg" alt="Saharat Yokthuan" width="96" height="96" />
+  <img src="./assets/avatar.jpg" alt="Saharat Yokthuan" width="96" height="96" />
   <br /><br />
   <img src="https://komarev.com/ghpvc/?username=likaraynah&label=PROFILE%20VIEWS&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/likaraynah?label=FOLLOWERS&style=for-the-badge&color=0f172a&labelColor=1e293b" alt="Followers" />
