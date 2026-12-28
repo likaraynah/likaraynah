@@ -72,3 +72,16 @@
   <img src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8" alt="Python" />
   <img src="https://img.shields.io/badge/UI%20%26%20Brand%20Design-0F172A?style=for-the-badge&logo=figma&logoColor=818CF8" alt="UI & Brand Design" />
 </div>
+
+<br />
+
+### Connect · ติดต่อ & ลิงก์
+
+<div align="left">
+  <a href="https://github.com/likaraynah/Bio-TH">
+    <img src="https://img.shields.io/badge/Portfolio_(Bio--TH)-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio (Bio-TH)" />
+  </a>
+  <a href="https://github.com/likaraynah">
+    <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub" />
+  </a>
+</div>
