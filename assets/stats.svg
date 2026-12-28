@@ -1,0 +1,37 @@
+<svg width="1160" height="196" viewBox="0 0 1160 196" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="barClip">
+      <rect x="40" y="114" width="500" height="10" rx="5" />
+    </clipPath>
+  </defs>
+
+  <!-- Left Card: Top Languages -->
+  <rect x="0.75" y="0.75" width="570" height="194.5" rx="14" fill="#0B1222" stroke="#1E293B" stroke-width="1.5" />
+  <text x="40" y="46" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="18" font-weight="600">Top Languages</text>
+  <text x="40" y="70" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">ACROSS PUBLIC REPOSITORIES</text>
+  <rect x="40" y="90" width="500" height="1" fill="#1E293B" />
+  <g clip-path="url(#barClip)">
+    <rect x="40.0" y="114" width="426.6" height="10" fill="#38BDF8" /><rect x="466.6" y="114" width="67.0" height="10" fill="#818CF8" /><rect x="533.6" y="114" width="6.4" height="10" fill="#FB923C" />
+  </g>
+  <circle cx="45" cy="144" r="4.5" fill="#38BDF8" /><text x="56" y="148" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13">TypeScript <tspan fill="#64748B">85.3%</tspan></text><circle cx="217" cy="144" r="4.5" fill="#818CF8" /><text x="228" y="148" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13">CSS <tspan fill="#64748B">13.4%</tspan></text><circle cx="389" cy="144" r="4.5" fill="#FB923C" /><text x="400" y="148" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13">HTML <tspan fill="#64748B">1.3%</tspan></text>
+
+  <!-- Right Card: GitHub Overview -->
+  <rect x="589.25" y="0.75" width="570" height="194.5" rx="14" fill="#0B1222" stroke="#1E293B" stroke-width="1.5" />
+  <text x="628" y="46" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="18" font-weight="600">GitHub Overview</text>
+  <text x="628" y="70" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">@LIKARAYNAH</text>
+  <rect x="628" y="90" width="492" height="1" fill="#1E293B" />
+
+  <g>
+    <text x="628" y="138" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="30" font-weight="700">5</text>
+    <text x="628" y="162" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12">Public Repos</text>
+
+    <text x="760" y="138" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="30" font-weight="700">0</text>
+    <text x="760" y="162" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12">Total Stars</text>
+
+    <text x="892" y="138" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="30" font-weight="700">0</text>
+    <text x="892" y="162" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12">Total Forks</text>
+
+    <text x="1024" y="138" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="30" font-weight="700">0</text>
+    <text x="1024" y="162" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12">Followers</text>
+  </g>
+</svg>
