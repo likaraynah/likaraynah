@@ -124,4 +124,5 @@
   <a href="https://www.tiktok.com/@saharat_cc">
     <img src="https://img.shields.io/badge/TikTok_(@saharat__cc)-0F172A?style=for-the-badge&logo=tiktok&logoColor=38BDF8" alt="TikTok @saharat_cc" />
   </a>
+  <a href="https://x.com/itsme_saharat"><img src="https://img.shields.io/badge/X-@itsme__saharat-0D1117?style=for-the-badge&logo=x&logoColor=white" alt="X @itsme_saharat" /></a>
 </div>
