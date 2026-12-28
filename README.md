@@ -91,4 +91,7 @@
   <a href="https://github.com/likaraynah">
     <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub" />
   </a>
+  <a href="https://www.tiktok.com/@saharat_cc">
+    <img src="https://img.shields.io/badge/TikTok_(@saharat__cc)-0F172A?style=for-the-badge&logo=tiktok&logoColor=38BDF8" alt="TikTok @saharat_cc" />
+  </a>
 </div>
