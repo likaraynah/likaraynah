@@ -1,26 +1,26 @@
-<h1 align="center">Saharat Yokthuan</h1>
-<p align="center">
-  <img src="https://files.catbox.moe/nvscv6.jpg" alt="Saharat Yokthuan" width="120" height="120">
-</p>
+<div align="center">
+  <img src="https://files.catbox.moe/nvscv6.jpg" alt="Saharat Yokthuan" width="120" height="120" />
+  <h1>Saharat Yokthuan</h1>
+  <p>Building clean Thai web apps &amp; exploring modern, minimal design.</p>
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=likaraynah&label=%E0%B8%88%E0%B8%B3%E0%B8%99%E0%B8%A7%E0%B8%99%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%8A%E0%B8%A1&color=0e75b6&style=flat" alt="จำนวนผู้เข้าชม" />
+    <img src="https://img.shields.io/github/followers/likaraynah?label=%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B2%E0%B8%A1&style=flat&color=0e75b6" alt="จำนวนผู้ติดตาม" />
+  </p>
+</div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=olympus-xi&label=จำนวนผู้เข้าชม&color=0e75b6&style=flat" alt="จำนวนผู้เข้าชม" />
-  <img src="https://img.shields.io/github/followers/olympus-xi?label=%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B2%E0%B8%A1&style=flat&color=0e75b6" alt="จำนวนผู้ติดตาม" />
-</p>
-# เกี่ยวกับฉัน
-## ชื่อ
+---
 
-<!--
-**likaraynah/likaraynah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## เกี่ยวกับฉัน
 
-Here are some ideas to get you started:
+- **ชื่อ:** Saharat Yokthuan
+- **ความสนใจ:** เขียนโค้ดพัฒนาเว็บแอปที่ใช้งานได้จริง และงานออกแบบที่เรียบ คม ทันสมัย (UI & Brand Design)
+- **ภาษาที่ใช้:** ไทย / English
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## โปรเจกต์
+
+| โปรเจกต์ | รายละเอียด |
+| --- | --- |
+| [**Schedule-TH**](https://github.com/likaraynah/Schedule-TH) | แอปตารางเวลาทำงาน เช็กเวลาเข้า-ออก จัดผลัด ดูภาพรวมทีม และนำเข้า/ส่งออก `.csv` |
+| [**Budget-TH**](https://github.com/likaraynah/Budget-TH) | แอปวางแผนงบประมาณ บันทึกรายรับ-รายจ่าย เป้าหมายการออม และนำเข้า/ส่งออก `.xlsx` |
+| [**Habit-TH**](https://github.com/likaraynah/Habit-TH) | แอปติดตามนิสัยรายวัน ดูสถิติความต่อเนื่อง และปฏิทินรายสัปดาห์/รายเดือน |
+| [**Bio-TH**](https://github.com/likaraynah/Bio-TH) | หน้าลิงก์ในไบโอส่วนตัวแบบ Mobile-first พร้อมโหมดสว่างและโหมดมืด |
