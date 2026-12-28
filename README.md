@@ -126,4 +126,5 @@
   </a>
   <a href="https://x.com/itsme_saharat"><img src="https://img.shields.io/badge/X-@itsme__saharat-0D1117?style=for-the-badge&logo=x&logoColor=white" alt="X @itsme_saharat" /></a>
   <a href="https://line.me/ti/p/EXpe9RS-fJ"><img src="https://img.shields.io/badge/LINE-Add_Friend-0F172A?style=for-the-badge&logo=line&logoColor=06C755" alt="LINE" /></a>
+  <a href="mailto:saharatyokthuan@gmail.com"><img src="https://img.shields.io/badge/Email-saharatyokthuan@gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email saharatyokthuan@gmail.com" /></a>
 </div>
