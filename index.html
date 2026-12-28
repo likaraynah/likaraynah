@@ -778,7 +778,8 @@
           document.getElementById("statStars").textContent = String(stars);
           setStatus("อัปเดตสดจาก GitHub", true);
 
-          var own = repos.filter(function (repo) { return !repo.fork && repo.languages_url; });
+          // Skip the profile repo itself so this portfolio page does not skew the language breakdown.
+          var own = repos.filter(function (repo) { return !repo.fork && repo.languages_url && repo.name !== "likaraynah"; });
           return Promise.all(own.map(function (repo) {
             return getJson(repo.languages_url).catch(function () { return null; });
           })).then(function (lists) {
