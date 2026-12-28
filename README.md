@@ -51,6 +51,18 @@
 
 <br />
 
+### GitHub Stats · สถิติ
+
+<div align="center">
+  <img src="./assets/stats.svg" alt="GitHub Overview and Top Languages" width="100%" />
+  <br /><br />
+  <img src="https://streak-stats.demolab.com?user=likaraynah&background=0B1222&border=1E293B&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&border_radius=12" alt="GitHub Streak Stats" width="62%" />
+  <br /><br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=likaraynah&bg_color=0B1222&color=CBD5E1&line=38BDF8&point=818CF8&area=true&hide_border=false&border_color=1E293B" alt="GitHub Contribution Activity Graph" width="100%" />
+</div>
+
+<br />
+
 ### Focus & Stack
 
 <div align="left">
