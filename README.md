@@ -28,11 +28,23 @@
       <h4><a href="https://github.com/likaraynah/Schedule-TH">Schedule-TH</a></h4>
       <p>แอปตารางเวลาทำงานภาษาไทย เช็กเวลาเข้า-ออกรายวัน จัดผลัด ดูภาพรวมทีมทั้งรายวัน/สัปดาห์/เดือน และนำเข้า-ส่งออก <code>.csv</code></p>
       <sub>Web App · Shift Tracker · CSV Import/Export</sub>
+
+      <p>
+        <a href="https://likaraynah.github.io/Schedule-TH/"><strong>Live Demo</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/likaraynah/Schedule-TH">GitHub Source</a>
+      </p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/likaraynah/Budget-TH">Budget-TH</a></h4>
       <p>เครื่องมือวางแผนงบประมาณ บันทึกรายรับ-รายจ่าย สรุปกราฟตามหมวดหมู่ ตั้งเป้าหมายการออม และนำเข้า-ส่งออก <code>.xlsx</code></p>
       <sub>Web App · Personal Finance · XLSX Import/Export</sub>
+
+      <p>
+        <a href="https://likaraynah.github.io/Budget-TH/"><strong>Live Demo</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/likaraynah/Budget-TH">GitHub Source</a>
+      </p>
     </td>
   </tr>
   <tr>
@@ -40,11 +52,23 @@
       <h4><a href="https://github.com/likaraynah/Habit-TH">Habit-TH</a></h4>
       <p>แอปติดตามนิสัยรายวัน เช็กความสม่ำเสมอ ดูปฏิทิน Streak และสถิติรายสัปดาห์/รายเดือน เก็บข้อมูลในเครื่อง</p>
       <sub>Web App · Habit Tracker · Local Storage</sub>
+
+      <p>
+        <a href="https://likaraynah.github.io/Habit-TH/"><strong>Live Demo</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/likaraynah/Habit-TH">GitHub Source</a>
+      </p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/likaraynah/Bio-TH">Bio-TH</a></h4>
       <p>หน้าลิงก์ในไบโอส่วนตัวสไตล์ Mobile-first มีแอนิเมชันนุ่มนวล ไอคอนโซเชียล และปุ่มสลับโหมดสว่าง/มืด</p>
       <sub>Landing Page · Mobile-First · Dark/Light Mode</sub>
+
+      <p>
+        <a href="https://likaraynah.github.io/Bio-TH/"><strong>Live Demo</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/likaraynah/Bio-TH">GitHub Source</a>
+      </p>
     </td>
   </tr>
   <tr>
@@ -52,6 +76,12 @@
       <h4><a href="https://github.com/likaraynah/Mandelbrot-TH">Mandelbrot-TH</a></h4>
       <p>เครื่องมือสำรวจแฟร็กทัล Mandelbrot เต็มหน้าจอ รองรับคลิกซูม ลากเลื่อน ไล่สีนุ่มนวล 6 จานสี พรีเซ็ต 6 จุด และปรับรอบคำนวณได้</p>
       <sub>Web App · Fractal Explorer · Web Workers</sub>
+
+      <p>
+        <a href="https://likaraynah.github.io/Mandelbrot-TH/"><strong>Live Demo</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/likaraynah/Mandelbrot-TH">GitHub Source</a>
+      </p>
     </td>
   </tr>
 </table>
