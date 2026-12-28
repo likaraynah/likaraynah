@@ -47,6 +47,13 @@
       <sub>Landing Page · Mobile-First · Dark/Light Mode</sub>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4><a href="https://github.com/likaraynah/Mandelbrot-TH">Mandelbrot-TH</a></h4>
+      <p>เครื่องมือสำรวจแฟร็กทัล Mandelbrot เต็มหน้าจอ รองรับคลิกซูม ลากเลื่อน ไล่สีนุ่มนวล 6 จานสี พรีเซ็ต 6 จุด และปรับรอบคำนวณได้</p>
+      <sub>Web App · Fractal Explorer · Web Workers</sub>
+    </td>
+  </tr>
 </table>
 
 <br />
