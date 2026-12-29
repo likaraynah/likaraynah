@@ -93,6 +93,8 @@
 <p align="center">
   <a href="https://github.com/likaraynah" title="GitHub"><img src="assets/contact/github.svg" width="52" height="52" alt="GitHub" title="GitHub"></a>
   &nbsp;
+  <a href="https://www.linkedin.com/in/lik-arainah-05958a450" title="LinkedIn"><img src="assets/contact/linkedin.svg" width="52" height="52" alt="LinkedIn" title="LinkedIn"></a>
+  &nbsp;
   <a href="https://www.tiktok.com/@saharat_cc" title="TikTok"><img src="assets/contact/tiktok.svg" width="52" height="52" alt="TikTok" title="TikTok"></a>
   &nbsp;
   <a href="https://x.com/itsme_saharat" title="X"><img src="assets/contact/x.svg" width="52" height="52" alt="X" title="X"></a>
