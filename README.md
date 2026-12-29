@@ -103,7 +103,7 @@
   &nbsp;
   <a href="https://discord.com/users/743280483462283344" title="@zetxero"><img src="assets/contact/discord.svg" width="52" height="52" alt="Discord" title="@zetxero"></a>
   &nbsp;
-  <a href="https://discord.gg/wFWG6tXYY" title="zetxero"><img src="assets/contact/discord-server.svg" width="52" height="52" alt="Discord Server" title="zetxero"></a>
+  <a href="https://discord.gg/QNCrMvJgX" title="zetxero"><img src="assets/contact/discord-server.svg" width="52" height="52" alt="Discord Server" title="zetxero"></a>
   &nbsp;
   <a href="https://www.instagram.com/saharat_yok/" title="Instagram"><img src="assets/contact/instagram.svg" width="52" height="52" alt="Instagram" title="Instagram"></a>
   &nbsp;
