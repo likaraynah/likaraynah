@@ -1,14 +1,25 @@
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+
+function splitGraphemes(value) {
+  if (typeof Intl !== "undefined" && Intl.Segmenter) {
+    return [...new Intl.Segmenter("th", { granularity: "grapheme" }).segment(value)].map(
+      (part) => part.segment
+    );
+  }
+  return Array.from(value);
+}
 
 export default function Typewriter({ words, typingMs = 90, pauseMs = 1400 }) {
   const [index, setIndex] = useState(0);
-  const [text, setText] = useState("");
+  const [count, setCount] = useState(0);
   const [deleting, setDeleting] = useState(false);
+  const current = words[index % words.length];
+  const glyphs = useMemo(() => splitGraphemes(current), [current]);
+  const text = glyphs.slice(0, count).join("");
 
   useEffect(() => {
-    const current = words[index % words.length];
-    const doneTyping = !deleting && text === current;
-    const doneDeleting = deleting && text === "";
+    const doneTyping = !deleting && count === glyphs.length;
+    const doneDeleting = deleting && count === 0;
     const delay = doneTyping ? pauseMs : deleting ? typingMs / 1.6 : typingMs;
 
     const timer = window.setTimeout(() => {
@@ -19,14 +30,14 @@ export default function Typewriter({ words, typingMs = 90, pauseMs = 1400 }) {
       if (doneDeleting) {
         setDeleting(false);
         setIndex((value) => (value + 1) % words.length);
+        setCount(0);
         return;
       }
-      const nextLength = deleting ? text.length - 1 : text.length + 1;
-      setText(current.slice(0, nextLength));
+      setCount((value) => (deleting ? value - 1 : value + 1));
     }, delay);
 
     return () => window.clearTimeout(timer);
-  }, [deleting, index, pauseMs, text, typingMs, words]);
+  }, [count, deleting, glyphs.length, pauseMs, typingMs, words.length]);
 
   return (
     <span className="typewriter">

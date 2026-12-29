@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { supabase, supabaseConfigured } from "../lib/supabase.js";
 
 function formatWhen(value) {
@@ -15,27 +15,44 @@ export default function Guestbook() {
   const [name, setName] = useState("");
   const [message, setMessage] = useState("");
   const [status, setStatus] = useState("");
+  const [loadError, setLoadError] = useState("");
   const [loading, setLoading] = useState(true);
   const [sending, setSending] = useState(false);
+  const sendingRef = useRef(false);
+  const loadIdRef = useRef(0);
 
   async function loadEntries() {
+    const requestId = ++loadIdRef.current;
     if (!supabase) {
-      setStatus("ยังไม่ได้ตั้งค่า Supabase");
-      setLoading(false);
+      if (requestId === loadIdRef.current) {
+        setLoadError("ยังไม่ได้ตั้งค่า Supabase");
+        setLoading(false);
+      }
       return;
     }
-    const { data, error } = await supabase
-      .from("guestbook_entries")
-      .select("id, name, message, created_at")
-      .order("created_at", { ascending: false })
-      .limit(30);
-    if (error) throw error;
-    setEntries(data || []);
+
+    try {
+      const { data, error } = await supabase
+        .from("guestbook_entries")
+        .select("id, name, message, created_at")
+        .order("created_at", { ascending: false })
+        .limit(30);
+
+      if (requestId !== loadIdRef.current) return;
+      if (error) throw error;
+      setEntries(data || []);
+      setLoadError("");
+    } catch (error) {
+      if (requestId !== loadIdRef.current) return;
+      throw error;
+    }
   }
 
   useEffect(() => {
     loadEntries()
-      .catch(() => setStatus("โหลดสมุดเยี่ยมไม่สำเร็จ"))
+      .catch(() => {
+        setLoadError("โหลดสมุดเยี่ยมไม่สำเร็จ");
+      })
       .finally(() => setLoading(false));
   }, []);
 
@@ -43,17 +60,19 @@ export default function Guestbook() {
     event.preventDefault();
     const trimmedName = name.trim();
     const trimmedMessage = message.trim();
-    if (!trimmedName || !trimmedMessage || !supabase) return;
+    if (!trimmedName || !trimmedMessage || !supabase || sendingRef.current) return;
 
+    sendingRef.current = true;
     setSending(true);
     setStatus("กำลังส่ง…");
     const { error } = await supabase.from("guestbook_entries").insert({
       name: trimmedName,
       message: trimmedMessage,
     });
-    setSending(false);
 
     if (error) {
+      sendingRef.current = false;
+      setSending(false);
       setStatus("ส่งไม่สำเร็จ ลองใหม่อีกครั้ง");
       return;
     }
@@ -65,6 +84,9 @@ export default function Guestbook() {
       await loadEntries();
     } catch {
       setStatus("ส่งแล้ว แต่โหลดรายการใหม่ไม่สำเร็จ");
+    } finally {
+      sendingRef.current = false;
+      setSending(false);
     }
   }
 
@@ -112,7 +134,8 @@ export default function Guestbook() {
 
       <section className="guestbook-list" aria-live="polite">
         {loading ? <p className="muted">กำลังโหลดข้อความ…</p> : null}
-        {!loading && !entries.length ? (
+        {!loading && loadError ? <p className="muted">{loadError}</p> : null}
+        {!loading && !loadError && !entries.length ? (
           <p className="muted">ยังไม่มีข้อความ เป็นคนแรกที่ทักทายได้เลย</p>
         ) : null}
         <ul>

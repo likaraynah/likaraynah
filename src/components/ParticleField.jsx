@@ -35,10 +35,10 @@ export default function ParticleField() {
       }));
     }
 
-    function draw() {
+    function paint(advance) {
       ctx.clearRect(0, 0, width, height);
       for (const p of particles) {
-        if (!reduceMotion) {
+        if (advance) {
           p.x += p.vx;
           p.y += p.vy;
           if (p.x < 0 || p.x > width) p.vx *= -1;
@@ -67,17 +67,25 @@ export default function ParticleField() {
           }
         }
       }
+    }
 
+    function draw() {
+      paint(!reduceMotion);
       frame += 1;
       if (!reduceMotion) raf = window.requestAnimationFrame(draw);
     }
 
+    function onResize() {
+      resize();
+      paint(false);
+    }
+
     resize();
     draw();
-    window.addEventListener("resize", resize);
+    window.addEventListener("resize", onResize);
     return () => {
       window.cancelAnimationFrame(raf);
-      window.removeEventListener("resize", resize);
+      window.removeEventListener("resize", onResize);
     };
   }, []);
 

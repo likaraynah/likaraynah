@@ -11,7 +11,7 @@
     <meta property="og:title" content="Saharat Yokthuan · @likaraynah" />
     <meta property="og:description" content="Portfolio — Thai web apps, UI & Brand Design" />
     <meta property="og:type" content="website" />
-    <link rel="icon" href="/avatar.jpg" />
+    <link rel="icon" href="./avatar.jpg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -22,6 +22,17 @@
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <script>
+      // GitHub Pages currently publishes the repository root. Until a built
+      // dist/ is deployed there, this source file would otherwise render blank.
+      (function () {
+        var built = document.querySelector('script[src*="assets/"]');
+        if (!built && /\.github\.io$/i.test(location.hostname)) {
+          var path = location.pathname.replace(/^\/likaraynah\/?/, "/");
+          location.replace("https://likaraynah.vercel.app" + path + location.search + location.hash);
+        }
+      })();
+    </script>
+    <script type="module" src="./src/main.jsx"></script>
   </body>
 </html>
