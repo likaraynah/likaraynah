@@ -36,13 +36,15 @@ The browser client uses the **publishable** key only. Do not commit a `service_r
 
 ## Run migrations against the hosted project
 
+The first migration, `20261229155006_create_guestbook_entries`, is already applied on the hosted project `pfrijebuxtlpynqccjgx`. It is recorded in the remote migration history as version `20261229155006` (`create_guestbook_entries`). `supabase db push` will skip it and apply only later migrations.
+
 After linking:
 
 ```bash
 supabase db push --yes --remote
 ```
 
-The first migration creates `public.guestbook_entries` with Row Level Security enabled. Anonymous visitors can read notes and insert a short name + message. They cannot update or delete rows.
+That migration creates `public.guestbook_entries` with Row Level Security enabled. Anonymous visitors can read notes and insert a short name + message. They cannot update or delete rows.
 
 ## GitHub Actions
 
@@ -55,4 +57,4 @@ If either secret is missing, the workflow skips the push and still succeeds.
 
 ## Portfolio client
 
-`index.html` loads `@supabase/supabase-js` from the jsDelivr CDN and `js/supabase-client.js`. The guestbook form reads and writes `guestbook_entries`. Until migrations are applied, the form stays hidden and the rest of the page is unchanged.
+`index.html` loads `@supabase/supabase-js` from the jsDelivr CDN and `js/supabase-client.js`. The guestbook form reads and writes `guestbook_entries`. The hosted table is already in place, so the form can load once this branch is deployed. If the table is missing, the form stays hidden and the rest of the page is unchanged.
