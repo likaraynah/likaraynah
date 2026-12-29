@@ -301,6 +301,27 @@
     .connect a:hover .arrow svg { transform: translate(3px, -3px); color: var(--ink); }
     .connect a:hover .t { background: var(--holo); -webkit-background-clip: text; background-clip: text; color: transparent; }
 
+    /* ---------- guestbook ---------- */
+    .guestbook { margin-top: 48px; }
+    .guestbook[hidden] { display: none; }
+    .guestbook h3 { font-family: var(--mono); font-weight: 800; font-size: 1.2rem; letter-spacing: -0.02em; }
+    .guestbook .lead { margin-top: 10px; }
+    .guestbook-form { display: grid; gap: 12px; margin-top: 22px; }
+    .guestbook-form label { display: grid; gap: 6px; font-family: var(--mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+    .guestbook-form input, .guestbook-form textarea {
+      width: 100%; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--line-strong);
+      background: var(--chip); color: var(--ink); font: inherit;
+    }
+    .guestbook-form textarea { min-height: 96px; resize: vertical; }
+    .guestbook-form .pill { justify-self: start; cursor: pointer; }
+    .guestbook-status { font-family: var(--mono); font-size: 13px; color: var(--faint); min-height: 1.4em; }
+    .guestbook-list { list-style: none; margin: 28px 0 0; padding: 0; }
+    .guestbook-list li { padding: 16px 0; border-top: 1px solid var(--line); }
+    .guestbook-list li:last-child { border-bottom: 1px solid var(--line); }
+    .guestbook-list .who { font-family: var(--mono); font-weight: 700; }
+    .guestbook-list .when { font-family: var(--mono); font-size: 12px; color: var(--faint); margin-left: 10px; }
+    .guestbook-list p { color: var(--muted); margin-top: 6px; }
+
     /* ---------- footer ---------- */
     footer { padding: 120px 0 60px; }
     footer .mark { font-family: var(--mono); font-weight: 800; font-size: clamp(2rem, 4vw, 2.8rem); letter-spacing: -0.045em; line-height: 1; }
@@ -554,7 +575,21 @@
           </a></li>
 
         </ul>
-      </ul>
+          <div class="guestbook" id="guestbook" hidden>
+            <h3>สมุดเยี่ยม · Guestbook</h3>
+            <p class="lead">ฝากข้อความสั้น ๆ ไว้ได้ ข้อความจะถูกเก็บใน Supabase</p>
+            <form class="guestbook-form" id="guestbookForm">
+              <label>ชื่อ
+                <input id="guestbookName" name="name" maxlength="80" required autocomplete="name" />
+              </label>
+              <label>ข้อความ
+                <textarea id="guestbookMessage" name="message" maxlength="500" required></textarea>
+              </label>
+              <button class="pill" type="submit">ส่งข้อความ</button>
+              <p class="guestbook-status" id="guestbookStatus" role="status"></p>
+            </form>
+            <ul class="guestbook-list" id="guestbookList"></ul>
+          </div>
         </div>
       </div></div>
     </section>
@@ -573,6 +608,8 @@
     </div>
   </footer>
 
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0"></script>
+  <script src="./js/supabase-client.js"></script>
   <script>
     (function () {
       "use strict";
@@ -869,6 +906,77 @@
         });
       }
       loadStats();
+    })();
+  </script>
+  <script>
+    (function () {
+      "use strict";
+      var box = document.getElementById("guestbook");
+      var form = document.getElementById("guestbookForm");
+      var list = document.getElementById("guestbookList");
+      var statusEl = document.getElementById("guestbookStatus");
+      var client = window.LikaraynahSupabase && window.LikaraynahSupabase.getClient();
+      if (!box || !form || !list || !client) return;
+
+      function setStatus(text) {
+        if (statusEl) statusEl.textContent = text || "";
+      }
+
+      function render(entries) {
+        list.innerHTML = "";
+        (entries || []).forEach(function (entry) {
+          var li = document.createElement("li");
+          var who = document.createElement("span");
+          who.className = "who";
+          who.textContent = entry.name || "ไม่ระบุชื่อ";
+          var when = document.createElement("span");
+          when.className = "when";
+          when.textContent = entry.created_at ? new Date(entry.created_at).toLocaleString("th-TH") : "";
+          var msg = document.createElement("p");
+          msg.textContent = entry.message || "";
+          li.appendChild(who);
+          li.appendChild(when);
+          li.appendChild(msg);
+          list.appendChild(li);
+        });
+      }
+
+      function loadEntries() {
+        return client
+          .from("guestbook_entries")
+          .select("id, name, message, created_at")
+          .order("created_at", { ascending: false })
+          .limit(20)
+          .then(function (res) {
+            if (res.error) throw res.error;
+            box.hidden = false;
+            render(res.data);
+          });
+      }
+
+      loadEntries().catch(function () {
+        box.hidden = true;
+      });
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        var name = (document.getElementById("guestbookName").value || "").trim();
+        var message = (document.getElementById("guestbookMessage").value || "").trim();
+        if (!name || !message) return;
+        setStatus("กำลังส่ง…");
+        client
+          .from("guestbook_entries")
+          .insert({ name: name, message: message })
+          .then(function (res) {
+            if (res.error) throw res.error;
+            form.reset();
+            setStatus("ส่งแล้ว ขอบคุณครับ");
+            return loadEntries();
+          })
+          .catch(function () {
+            setStatus("ส่งไม่สำเร็จ ลองใหม่อีกครั้ง");
+          });
+      });
     })();
   </script>
 </body>
