@@ -2,6 +2,8 @@ import GithubCalendar from "../components/GithubCalendar.jsx";
 import TechStack from "../components/TechStack.jsx";
 import { about, owner } from "../data/site.js";
 
+const avatarSrc = `${import.meta.env.BASE_URL}avatar.jpg`;
+
 export default function About() {
   return (
     <div className="stack-page">
@@ -38,7 +40,7 @@ export default function About() {
           </div>
         </div>
         <div className="about-portrait">
-          <img src="/avatar.jpg" alt={`รูปโปรไฟล์ของ ${owner.name}`} />
+          <img src={avatarSrc} alt={`รูปโปรไฟล์ของ ${owner.name}`} />
         </div>
       </section>
 

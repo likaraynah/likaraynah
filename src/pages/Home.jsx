@@ -2,6 +2,8 @@ import { Link } from "react-router-dom";
 import Typewriter from "../components/Typewriter.jsx";
 import { owner, typingLines } from "../data/site.js";
 
+const avatarSrc = `${import.meta.env.BASE_URL}avatar.jpg`;
+
 export default function Home() {
   return (
     <section className="hero">
@@ -29,7 +31,7 @@ export default function Home() {
       </div>
       <div className="hero-visual">
         <div className="hero-orbit" aria-hidden="true" />
-        <img src="/avatar.jpg" alt={`รูปโปรไฟล์ของ ${owner.name}`} />
+        <img src={avatarSrc} alt={`รูปโปรไฟล์ของ ${owner.name}`} />
       </div>
     </section>
   );
