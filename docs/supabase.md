@@ -1,6 +1,6 @@
 # Supabase
 
-This repository is a GitHub profile README plus a Vite + React portfolio. It is linked to the hosted Supabase project **likaraynah**.
+This repository is a GitHub profile README plus a static portfolio (`index.html`) on GitHub Pages. It is linked to the hosted Supabase project **likaraynah**.
 
 | | |
 | --- | --- |
@@ -14,7 +14,7 @@ The browser client uses the **publishable** key only. Do not commit a `service_r
 ## Local setup
 
 1. Install the [Supabase CLI](https://supabase.com/docs/guides/local-development/cli/getting-started).
-2. Copy the example env file:
+2. Copy the example env file (optional for the static site; useful for local tooling):
 
    ```bash
    cp .env.example .env
@@ -57,8 +57,4 @@ If either secret is missing, the workflow skips the push and still succeeds.
 
 ## Portfolio client
 
-The React app reads `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` (see `.env.example`). `src/lib/supabase.js` creates the `@supabase/supabase-js` client. The Guestbook page reads and writes `guestbook_entries`.
-
-On Vercel, set those two `VITE_` variables for the **likaraynah** project so production builds include them. The publishable key is safe to expose in the browser; a secret/service_role key is not.
-
-If the env vars are missing at build time, the client falls back to the same public URL and publishable key so the guestbook can still load.
+`index.html` loads `@supabase/supabase-js` from the jsDelivr CDN and `js/supabase-client.js`. The guestbook form reads and writes `guestbook_entries`. The hosted table is already in place, so the form can load once this branch is deployed. If the table is missing, the form stays hidden and the rest of the page is unchanged.
