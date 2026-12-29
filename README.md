@@ -101,6 +101,8 @@
   &nbsp;
   <a href="https://line.me/ti/p/EXpe9RS-fJ" title="LINE"><img src="assets/contact/line.svg" width="52" height="52" alt="LINE" title="LINE"></a>
   &nbsp;
+  <a href="https://discord.com/users/743280483462283344" title="@zetxero"><img src="assets/contact/discord.svg" width="52" height="52" alt="Discord" title="@zetxero"></a>
+  &nbsp;
   <a href="https://www.instagram.com/saharat_yok/" title="Instagram"><img src="assets/contact/instagram.svg" width="52" height="52" alt="Instagram" title="Instagram"></a>
   &nbsp;
   <a href="mailto:saharatyokthuan@gmail.com" title="Email"><img src="assets/contact/email.svg" width="52" height="52" alt="Email" title="Email"></a>
