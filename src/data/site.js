@@ -102,8 +102,8 @@ export const contacts = [
   {
     id: "linkedin",
     label: "LinkedIn",
-    href: "https://www.linkedin.com/in/lik-arainah-05958a450",
-    detail: "lik-arainah",
+    href: "https://www.linkedin.com/in/saharat-y-070080414",
+    detail: "saharat-y-070080414",
   },
   {
     id: "tiktok",
