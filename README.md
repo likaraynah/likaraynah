@@ -88,14 +88,20 @@
 
 ## ติดต่อ · Connect
 
-ทักมาคุยกันได้ตามช่องทางด้านล่าง หรือส่งอีเมลมาที่ [saharatyokthuan@gmail.com](mailto:saharatyokthuan@gmail.com)
+<p align="center">ทักมาคุยกันได้ตามช่องทางด้านล่าง</p>
 
-<p align="left">
-  <a href="https://www.tiktok.com/@saharat_cc"><img src="https://img.shields.io/badge/TikTok-111111?style=flat-square&amp;logo=tiktok&amp;logoColor=F5F0E6" alt="TikTok"></a>
-  <a href="https://x.com/itsme_saharat"><img src="https://img.shields.io/badge/X-111111?style=flat-square&amp;logo=x&amp;logoColor=F5F0E6" alt="X"></a>
-  <a href="https://www.instagram.com/saharat_yok/"><img src="https://img.shields.io/badge/Instagram-111111?style=flat-square&amp;logo=instagram&amp;logoColor=F5A3C7" alt="Instagram"></a>
-  <a href="https://line.me/ti/p/EXpe9RS-fJ"><img src="https://img.shields.io/badge/LINE-111111?style=flat-square&amp;logo=line&amp;logoColor=06C755" alt="LINE"></a>
-  <a href="mailto:saharatyokthuan@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=flat-square&amp;logo=gmail&amp;logoColor=EA4335" alt="Email"></a>
+<p align="center">
+  <a href="https://github.com/likaraynah" title="GitHub"><img src="assets/contact/github.svg" width="52" height="52" alt="GitHub" title="GitHub"></a>
+  &nbsp;
+  <a href="https://www.tiktok.com/@saharat_cc" title="TikTok"><img src="assets/contact/tiktok.svg" width="52" height="52" alt="TikTok" title="TikTok"></a>
+  &nbsp;
+  <a href="https://x.com/itsme_saharat" title="X"><img src="assets/contact/x.svg" width="52" height="52" alt="X" title="X"></a>
+  &nbsp;
+  <a href="https://line.me/ti/p/EXpe9RS-fJ" title="LINE"><img src="assets/contact/line.svg" width="52" height="52" alt="LINE" title="LINE"></a>
+  &nbsp;
+  <a href="https://www.instagram.com/saharat_yok/" title="Instagram"><img src="assets/contact/instagram.svg" width="52" height="52" alt="Instagram" title="Instagram"></a>
+  &nbsp;
+  <a href="mailto:saharatyokthuan@gmail.com" title="Email"><img src="assets/contact/email.svg" width="52" height="52" alt="Email" title="Email"></a>
 </p>
 
 ---
