@@ -21,7 +21,7 @@ W = 58  # info column width in characters
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STACK = ["TypeScript", "React", "Vite", "Python", "Figma", "JavaScript"]
-PROJECTS = ["Habit-TH", "Budget-TH", "Bio-TH", "Schedule-TH", "Mandelbrot-TH"]
+PROJECTS = ["Habit-TH", "Budget-TH", "Bio-TH", "Schedule-TH", "Mandelbrot-TH", "Muek-TH", "Product3D-TH"]
 PORTFOLIO = "likaraynah.github.io/likaraynah/"
 CONTACTS = [
     ("TikTok", "@saharat_cc"),

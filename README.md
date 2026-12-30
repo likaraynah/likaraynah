@@ -60,6 +60,18 @@
 
 [**Live Demo**](https://likaraynah.github.io/Mandelbrot-TH/) · [Source](https://github.com/likaraynah/Mandelbrot-TH) · `JavaScript`
 
+### Muek-TH (หมึก)
+
+สมุดโน้ตมาร์กดาวน์ภาษาไทย เขียน ดูตัวอย่าง ค้นหา และบันทึกอัตโนมัติ เก็บโน้ตไว้ในเบราว์เซอร์
+
+[**Live Demo**](https://likaraynah.github.io/Muek-TH/) · [Source](https://github.com/likaraynah/Muek-TH) · `TypeScript`
+
+### Product3D-TH (AURA One)
+
+หน้าแสดงสินค้า 3 มิติแบบพรีเมียม หมุนดูรอบสินค้า ซูม หมุนอัตโนมัติ เลือกชุดแสง และเปลี่ยนสีกับวัสดุได้
+
+[**Live Demo**](https://likaraynah.github.io/Product3D-TH/) · [Source](https://github.com/likaraynah/Product3D-TH) · `TypeScript`
+
 ## เครื่องมือ · Stack
 
 <p align="left">
