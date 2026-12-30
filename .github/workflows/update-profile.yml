@@ -1,0 +1,45 @@
+name: Update profile stats
+
+on:
+  schedule:
+    # 01:00 UTC = 08:00 Asia/Bangkok
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # Reads public profile stats through the GitHub API (GraphQL needs a token).
+      - run: python update_profile.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit refreshed cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dark_mode.svg light_mode.svg
+          if git diff --staged --quiet; then
+            echo "Profile cards unchanged."
+            exit 0
+          fi
+          # [skip ci] keeps this commit from starting other push workflows.
+          git commit -m "chore: refresh profile stats [skip ci]"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
