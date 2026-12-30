@@ -36,7 +36,7 @@ jobs:
             echo "Profile cards unchanged."
             exit 0
           fi
-          # No [skip ci]: the snake workflow ignores commits that only touch the
+          # Deliberately not marked to skip CI: the snake workflow ignores commits that only touch the
           # card SVGs (paths-ignore), while the Pages deploy must still run,
           # otherwise the legacy branch build publishes the unbuilt source.
           git commit -m "chore: refresh profile stats"
