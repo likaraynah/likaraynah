@@ -40,7 +40,6 @@ export const projects = [
       "แอปตารางเวลาทำงานภาษาไทย เช็กเข้า-ออกงาน จัดผลัด ดูภาพรวมทีม และนำเข้า-ส่งออก .csv",
     tags: ["TypeScript", "React", "CSV"],
     demo: "https://likaraynah.github.io/Schedule-TH/",
-    github: "https://github.com/likaraynah/Schedule-TH",
   },
   {
     name: "Budget-TH",
@@ -48,7 +47,6 @@ export const projects = [
       "เครื่องมือวางแผนงบประมาณ บันทึกรายรับ-รายจ่าย ดูกราฟตามหมวดหมู่ ตั้งเป้าหมายการออม และนำเข้า-ส่งออก .xlsx",
     tags: ["TypeScript", "React", "XLSX"],
     demo: "https://likaraynah.github.io/Budget-TH/",
-    github: "https://github.com/likaraynah/Budget-TH",
   },
   {
     name: "Habit-TH",
@@ -56,7 +54,6 @@ export const projects = [
       "แอปติดตามนิสัยรายวัน พร้อมปฏิทิน Streak และสถิติรายสัปดาห์/รายเดือน เก็บข้อมูลไว้ในเครื่อง",
     tags: ["TypeScript", "React", "LocalStorage"],
     demo: "https://likaraynah.github.io/Habit-TH/",
-    github: "https://github.com/likaraynah/Habit-TH",
   },
   {
     name: "Bio-TH",
@@ -64,7 +61,6 @@ export const projects = [
       "หน้าลิงก์ในไบโอที่ออกแบบมาสำหรับมือถือ มีแอนิเมชัน ไอคอนโซเชียล และโหมดสว่าง/มืด",
     tags: ["TypeScript", "Mobile-first"],
     demo: "https://likaraynah.github.io/Bio-TH/",
-    github: "https://github.com/likaraynah/Bio-TH",
   },
   {
     name: "Mandelbrot-TH",
@@ -72,7 +68,6 @@ export const projects = [
       "เครื่องมือสำรวจแฟร็กทัล Mandelbrot ซูม ลากเลื่อน เปลี่ยนจานสี และปรับรอบคำนวณได้",
     tags: ["JavaScript", "Canvas"],
     demo: "https://likaraynah.github.io/Mandelbrot-TH/",
-    github: "https://github.com/likaraynah/Mandelbrot-TH",
   },
   {
     name: "Muek-TH",
@@ -80,7 +75,6 @@ export const projects = [
       "สมุดโน้ตมาร์กดาวน์ภาษาไทยที่เงียบและมุ่งเน้น เขียน ดูตัวอย่าง ค้นหา และเก็บไว้ในเบราว์เซอร์",
     tags: ["TypeScript", "React", "Vite"],
     demo: "https://likaraynah.github.io/Muek-TH/",
-    github: "https://github.com/likaraynah/Muek-TH",
   },
   {
     name: "Product3D-TH",
@@ -88,7 +82,6 @@ export const projects = [
       "หน้าแสดงสินค้า 3 มิติของ AURA One หมุนดูรอบตัว ปรับแสง และเลือกสีกับวัสดุได้",
     tags: ["TypeScript", "React", "Three.js"],
     demo: "https://likaraynah.github.io/Product3D-TH/",
-    github: "https://github.com/likaraynah/Product3D-TH",
   },
 ];
 

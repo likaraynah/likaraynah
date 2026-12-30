@@ -8,7 +8,7 @@ export default function Projects() {
         <h1>
           My recent <span>works</span>
         </h1>
-        <p>เว็บแอปภาษาไทยที่เปิดใช้ได้จริง พร้อมลิงก์เดโมและซอร์สบน GitHub</p>
+        <p>เว็บแอปภาษาไทยที่เปิดใช้ได้จริง พร้อมลิงก์เดโม</p>
       </div>
 
       <div className="project-grid">
@@ -28,9 +28,6 @@ export default function Projects() {
               <div className="project-actions">
                 <a className="btn primary" href={project.demo} target="_blank" rel="noopener noreferrer">
                   Demo
-                </a>
-                <a className="btn ghost" href={project.github} target="_blank" rel="noopener noreferrer">
-                  GitHub
                 </a>
               </div>
             </div>
