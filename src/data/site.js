@@ -107,8 +107,8 @@ export const contacts = [
   {
     id: "x",
     label: "X",
-    href: "https://x.com/itsme_saharat",
-    detail: "@itsme_saharat",
+    href: "https://x.com/saharat_yok",
+    detail: "@saharat_yok",
   },
   {
     id: "line",

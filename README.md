@@ -104,7 +104,7 @@
   &nbsp;
   <a href="https://www.tiktok.com/@saharat_cc" title="TikTok"><img src="assets/contact/tiktok.svg" width="52" height="52" alt="TikTok" title="TikTok"></a>
   &nbsp;
-  <a href="https://x.com/itsme_saharat" title="X"><img src="assets/contact/x.svg" width="52" height="52" alt="X" title="X"></a>
+  <a href="https://x.com/saharat_yok" title="X"><img src="assets/contact/x.svg" width="52" height="52" alt="X" title="X"></a>
   &nbsp;
   <a href="https://line.me/ti/p/EXpe9RS-fJ" title="LINE"><img src="assets/contact/line.svg" width="52" height="52" alt="LINE" title="LINE"></a>
   &nbsp;

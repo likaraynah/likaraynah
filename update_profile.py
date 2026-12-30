@@ -25,7 +25,7 @@ PROJECTS = ["Habit-TH", "Budget-TH", "Bio-TH", "Schedule-TH", "Mandelbrot-TH", "
 PORTFOLIO = "likaraynah.github.io/likaraynah/"
 CONTACTS = [
     ("TikTok", "@saharat_cc"),
-    ("X", "@itsme_saharat"),
+    ("X", "@saharat_yok"),
     ("Instagram", "@saharat_yok"),
     ("LINE", "line.me/ti/p/EXpe9RS-fJ"),
     ("Email", "saharatyokthuan@gmail.com"),
