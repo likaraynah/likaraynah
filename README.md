@@ -1,9 +1,4 @@
-<p align="center">
-  <a href="https://likaraynah.github.io/likaraynah/"><img src="assets/avatar.jpg" width="112" alt="Saharat Yokthuan"></a>
-</p>
-
 <h1 align="center">Saharat Yokthuan</h1>
-
 <p align="center">
   <strong><a href="https://github.com/likaraynah">@likaraynah</a></strong><br>
   <em>เว็บแอปภาษาไทยที่ใช้งานได้จริง กับงานออกแบบที่เรียบ คม และทันสมัย</em>
