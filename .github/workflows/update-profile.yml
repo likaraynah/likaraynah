@@ -36,8 +36,10 @@ jobs:
             echo "Profile cards unchanged."
             exit 0
           fi
-          # [skip ci] keeps this commit from starting other push workflows.
-          git commit -m "chore: refresh profile stats [skip ci]"
+          # No [skip ci]: the snake workflow ignores commits that only touch the
+          # card SVGs (paths-ignore), while the Pages deploy must still run,
+          # otherwise the legacy branch build publishes the unbuilt source.
+          git commit -m "chore: refresh profile stats"
           for i in 1 2 3; do
             git pull --rebase origin main && git push origin HEAD:main && exit 0
             sleep 5
