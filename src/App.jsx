@@ -5,6 +5,8 @@ import Navbar from "./components/Navbar.jsx";
 import ParticleField from "./components/ParticleField.jsx";
 import Preloader from "./components/Preloader.jsx";
 import ScrollToTop from "./components/ScrollToTop.jsx";
+import useLenis from "./hooks/useLenis.js";
+import useReveal from "./hooks/useReveal.js";
 import About from "./pages/About.jsx";
 import Guestbook from "./pages/Guestbook.jsx";
 import Home from "./pages/Home.jsx";
@@ -12,6 +14,8 @@ import Projects from "./pages/Projects.jsx";
 
 export default function App() {
   const [loading, setLoading] = useState(true);
+  useLenis();
+  useReveal();
 
   useEffect(() => {
     const timer = window.setTimeout(() => setLoading(false), 900);

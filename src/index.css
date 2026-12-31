@@ -205,20 +205,12 @@ textarea {
   border: 1px solid var(--line);
   border-radius: 12px;
   background: transparent;
-  position: relative;
+  color: var(--ink);
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  cursor: pointer;
 }
-
-.menu-btn span:not(.sr-only) {
-  position: absolute;
-  left: 11px;
-  width: 18px;
-  height: 2px;
-  background: var(--ink);
-}
-
-.menu-btn span:nth-child(2) { top: 14px; }
-.menu-btn span:nth-child(3) { top: 20px; }
-.menu-btn span:nth-child(4) { top: 26px; }
 
 .hero,
 .about-hero {
