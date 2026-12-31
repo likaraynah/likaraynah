@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Menu, X } from "lucide-react";
 import { NavLink } from "react-router-dom";
 import { navItems, owner } from "../data/site.js";
 
@@ -37,12 +38,10 @@ export default function Navbar() {
           type="button"
           aria-expanded={open}
           aria-controls="site-nav"
+          aria-label={open ? "ปิดเมนู" : "เปิดเมนู"}
           onClick={() => setOpen((value) => !value)}
         >
-          <span className="sr-only">{open ? "ปิดเมนู" : "เปิดเมนู"}</span>
-          <span />
-          <span />
-          <span />
+          {open ? <X size={20} aria-hidden="true" /> : <Menu size={20} aria-hidden="true" />}
         </button>
 
         <nav id="site-nav" className={`nav-links${open ? " is-open" : ""}`}>

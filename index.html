@@ -33,6 +33,18 @@
         }
       })();
     </script>
+    <script>
+      (function () {
+        var src = "%VITE_UMAMI_SRC%";
+        var id = "%VITE_UMAMI_WEBSITE_ID%";
+        if (!src || !id || src.indexOf("%") === 0 || id.indexOf("%") === 0) return;
+        var s = document.createElement("script");
+        s.defer = true;
+        s.src = src;
+        s.dataset.websiteId = id;
+        document.head.appendChild(s);
+      })();
+    </script>
     <script type="module" src="./src/main.jsx"></script>
   </body>
 </html>
